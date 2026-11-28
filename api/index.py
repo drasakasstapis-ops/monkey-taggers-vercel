@@ -11,7 +11,7 @@ class GameInfo:
     def __init__(self):
         self.TitleId: str = "1E73C"
         self.SecretKey: str = "XJUNZO7QM9W8E19GM1P98PPUIX5GBQMGRHJYFDB7ESYR9U9BGM"
-        self.ApiKey: str = "OC|1446479828549287|aee1f1d5c8ba8dd4423164019303d0a6"
+        self.ApiKey: str = "OC|1486940074503936|db1077d2a3921fe7daa8c871b0662c9e"
 
     def get_auth_headers(self):
         return {"content-type": "application/json", "X-SecretKey": self.SecretKey}
