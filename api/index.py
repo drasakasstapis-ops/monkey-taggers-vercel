@@ -181,7 +181,7 @@ def get_title_data_v2():
 
 @app.route("/api/dtd", methods=["POST", "GET"])
 def get_motd():
-    return jsonify({"MOTD": "<color=yellow>WELCOME TO ETHAN TAG!</color>\n\n<color=red>SCIENCE UPDATE! WE CAN DO NEWER UPDATES!</color>\n\n\n<color=magenta>discord.gg/9vDRAGhaws!</color>\n<color=orange>CREDITS: QWIZX, NM13L, ETHAN</color>"})
+    return jsonify({"MOTD": "<color=yellow>WELCOME TO MONKEY TAGGERS!</color>\n\n<color=red>SCIENCE UPDATE! WE CAN DO NEWER UPDATES!</color>\n\n\n<color=magenta>discord.gg/9vDRAGhaws!</color>\n<color=orange>CREDITS: QWIZX, NM13L, ETHAN</color>"})
 
 @app.route("/api/CheckForBadName", methods=["POST"])
 def check_for_bad_name():
