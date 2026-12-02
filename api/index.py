@@ -198,23 +198,23 @@ def titledata():
             "Elder", "Honey", "Nurse", "Doctor", "Rebel", "Shape", "Ally", "Driver", "Deputy", "Wizard"
         ],
         # Bundle and Sign Configurations
-        "BundleBoardSign": "<color=#ff4141>https://discord.gg/gPYkFuwe4S</color>",
-        "BundleKioskButton": "<color=#ff4141>https://discord.gg/gPYkFuwe4S</color>",
-        "BundleKioskSign": "<color=#ff4141>https://discord.gg/gPYkFuwe4S</color>",
-        "BundleLargeSign": "<color=#ff4141>https://discord.gg/gPYkFuwe4S</color>",
+        "BundleBoardSign": "<color=#ff4141>https://discord.gg/ZTZRBkqY</color>",
+        "BundleKioskButton": "<color=#ff4141>https://discord.gg/ZTZRBkqY</color>",
+        "BundleKioskSign": "<color=#ff4141>https://https://discord.gg/ZTZRBkqY</color>",
+        "BundleLargeSign": "<color=#ff4141>https://discord.gg/ZTZRBkqY</color>",
         "SeasonalStoreBoardSign": "<color=red>RATE THE GAME 5 STARS!</color>\n<color=blue>.GG/UNLOADTAG</color>",
         # Text and Messages
         "EmptyFlashbackText": "FLOOR TWO NOW OPEN\n FOR BUSINESS\n\nSTILL SEARCHING FOR\nBOX LABELED 2021",
         "MOTD": "<color=blue>WELCOME TO</color> <color=purple>TOP TAG V2!</color>\n\n<color=purple>OWNER -</color> <color=blue>TUTEL</color> <color=purple>|</color> <color=purple>CO-OWNER -</color> <color=blue>ADR AND Z3N0N</color>",
-        "TOBAlreadyOwnCompTxt": "DISCORD.GG/CHRISTMASTAG",
-        "TOBAlreadyOwnPurchaseBundle": "CHRISTMAS TAG",
-        "TOBDefCompTxt": "DISCORD.GG/CHRISTMASTAG",
-        "TOBDefPurchaseBtnDefTxt": "CHRISTMAS TAG",
+        "TOBAlreadyOwnCompTxt": "discord.gg/ZTZRBkqY",
+        "TOBAlreadyOwnPurchaseBundle": "ZENITH TAG",
+        "TOBDefCompTxt": "discord.gg/ZTZRBkqY",
+        "TOBDefPurchaseBtnDefTxt": "ZENITH TAG",
         # Legal and Versions
         "EnableCustomAuthentication": True,
         "LatestPrivacyPolicyVersion": "2024.09.20",
         "LatestTOSVersion": "2024.09.20",
-        "TOS_2024.09.20": "https://discord.gg/gPYkFuwe4S",
+        "TOS_2024.09.20": "https://discord.gg/ZTZRBkqY",
         "EnableTwoFactorAuth": False,
         "MaxLoginAttempts": 5,
         "SessionTimeoutMinutes": 30,
@@ -246,7 +246,7 @@ def titledata():
         "RegionPriority": ["US", "EU", "AS"],
         "EnableSpectatorMode": True,
         "TutorialEnabled": True,
-        "NewsFeedUrl": "https://discord.gg/gPYkFuwe4S",
+        "NewsFeedUrl": "https://discord.gg/ZTZRBkqY",
         "UpdateCheckInterval": 3600,
         "BackupInterval": 86400,
         "LogLevel": "INFO",
@@ -291,7 +291,7 @@ def titledata():
         "CustomSkinUploadLimit": 5,
         "ServerRestartIntervalHours": 24,
         "MaxReportCountPerDay": 5,
-        "BanAppealUrl": "https://discord.gg/CHRISTMASTAG",
+        "BanAppealUrl": "https://discord.gg/ZTZRBkqY",
         "EnableCrossplay": True,
         "DefaultFOV": 90,
         "MaxFOV": 120,
@@ -312,7 +312,7 @@ def titledata():
         "EnableVoiceModeration": True,
         "VoiceModerationThreshold": 0.9,
         "EnablePlayerFeedback": True,
-        "FeedbackSubmissionUrl": "https://discord.gg/CHRISTMASTAG/feedback"
+        "FeedbackSubmissionUrl": "https://discord.gg/ZTZRBkqY/feedback"
     }
     return jsonify(response_data)
 
