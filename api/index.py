@@ -205,7 +205,10 @@ def titledata():
         "SeasonalStoreBoardSign": "<color=red>RATE THE GAME 5 STARS!</color>\n<color=blue>.GG/UNLOADTAG</color>",
         # Text and Messages
         "EmptyFlashbackText": "FLOOR TWO NOW OPEN\n FOR BUSINESS\n\nSTILL SEARCHING FOR\nBOX LABELED 2021",
-        "MOTD": "<color=blue>WELCOME TO</color> <color=purple>TOP TAG V2!</color>\n\n<color=purple>OWNER -</color> <color=blue>TUTEL</color> <color=purple>|</color> <color=purple>CO-OWNER -</color> <color=blue>ADR AND Z3N0N</color>",
+        "MOTD": "<<color=#8000ff>WELCOME TO ZENITH TAG!</color>
+<color=#00ffff>WE ARE IN THE NOWRUZ 2024 UPDATE</color>
+<color=#fff700><color=#fff700>FOUNDERS / DEV : ZERO,THATONEPRO</color></color>
+<color=#000000>CHANGE YOUR NAME FROM GORILA#### ITS BANNABLE</color>",
         "TOBAlreadyOwnCompTxt": "discord.gg/ZTZRBkqY",
         "TOBAlreadyOwnPurchaseBundle": "ZENITH TAG",
         "TOBDefCompTxt": "discord.gg/ZTZRBkqY",
