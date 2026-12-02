@@ -8,7 +8,7 @@ app = Flask(__name__) # this backend is custom amde by ETHAN ts is PRIVATE
 class GameInfo:
     def __init__(self):
         self.TitleId = "1E73C"
-        self.SecretKey = "XJUNZO7QM9W8E19GM1P98PPUIX5GBQMGRHJYFDB7ESYR9U9BGM"
+        self.SecretKey = "GUZ63TQFHTKRPTZCA7W68EW81XSKRDOMY8DUNGX6J4TDZ31X33"
         self.ApiKey = "OC|1486940074503936|db1077d2a3921fe7daa8c871b0662c9e"
 
     def get_auth_headers(self):
