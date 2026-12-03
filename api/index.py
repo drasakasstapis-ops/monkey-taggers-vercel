@@ -202,11 +202,11 @@ def titledata():
         "BundleKioskButton": "<color=#ff4141>https://discord.gg/ZTZRBkqY</color>",
         "BundleKioskSign": "<color=#ff4141>https://https://discord.gg/ZTZRBkqY</color>",
         "BundleLargeSign": "<color=#ff4141>https://discord.gg/ZTZRBkqY</color>",
-        "SeasonalStoreBoardSign": "<color=red>RATE THE GAME 5 STARS!</color>\n<color=blue>.GG/UNLOADTAG</color>",
+        "SeasonalStoreBoardSign": "<color=red>RATE THE GAME 5 STARS!</color>\n<color=blue>.gg/ZTZRBkqY</color>",
         # Text and Messages
         "EmptyFlashbackText": "FLOOR TWO NOW OPEN\n FOR BUSINESS\n\nSTILL SEARCHING FOR\nBOX LABELED 2021",
-        "MOTD": "<<color=#8000ff>WELCOME TO ZENITH TAG!</color>
-<color=#00ffff>WE ARE IN THE NOWRUZ 2024 UPDATE</color>
+        "MOTD": "<<color=#8000ff>WELCOME TO ZENITH TAG!</color><color=#00ffff>
+        WE ARE IN THE NOWRUZ 2024 UPDATE</color>
 <color=#fff700><color=#fff700>FOUNDERS / DEV : ZERO,THATONEPRO</color></color>
 <color=#000000>CHANGE YOUR NAME FROM GORILA#### ITS BANNABLE</color>",
         "TOBAlreadyOwnCompTxt": "discord.gg/ZTZRBkqY",
