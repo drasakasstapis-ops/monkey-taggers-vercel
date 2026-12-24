@@ -8,7 +8,7 @@ app = Flask(__name__)
 
 TITLE_ID = "1E73C"
 SECRET_KEY = "GUZ63TQFHTKRPTZCA7W68EW81XSKRDOMY8DUNGX6J4TDZ31X33"
-API_KEY = "OC|1486940074503936|db1077d2a3921fe7daa8c871b0662c9e"
+API_KEY = "OC|1560543343802509|124f2fd0fa4b9911d4214efad1ac3219"
 
 def get_auth_headers():
     return {"Content-Type": "application/json", "X-SecretKey": SECRET_KEY}
